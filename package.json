@@ -1,0 +1,13 @@
+{
+  "name": "tiem-nha-dao-zalo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6",
+    "zca-js": "^2.4.0"
+  }
+}
